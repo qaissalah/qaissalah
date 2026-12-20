@@ -31,7 +31,7 @@ Collaborated on TypeScript end-to-end tests for registration, cart operations, a
 
 ## Other work
 
-- [Hybrid Search App](https://github.com/qaissalah/Hybrid-Search-App)
+- [Hybrid Search App](https://github.com/qaissalah/Hybrid-Search-App) — early React Native WebView learning prototype.
 - [Qais-Salah](https://github.com/Qais-Salah) — my earlier GitHub account and additional academic contributions.
 
 The team projects above link to their original repositories; the contribution links highlight my individual work.
